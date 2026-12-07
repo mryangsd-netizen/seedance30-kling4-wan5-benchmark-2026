@@ -1,0 +1,112 @@
+{
+  "updated_at": "2026-12-07",
+  "workspace_reference": "https://seedance30.com/",
+  "independent_third_party_notice": "Seedance30.com is an independent third-party multi-model AI video and image workspace and is not affiliated with ByteDance.",
+  "starter_free_credits": {
+    "amount": 40,
+    "validity_days": 365
+  },
+  "hosted_model_rates": [
+    {
+      "model": "Seedance Fast",
+      "billing": "10 credits flat (5s or 10s)",
+      "clip_5s_credits": 10,
+      "clip_10s_credits": 10,
+      "native_audio": false
+    },
+    {
+      "model": "Seedance Quality",
+      "billing": "2 credits/sec",
+      "clip_5s_credits": 10,
+      "clip_10s_credits": 20,
+      "native_audio": false
+    },
+    {
+      "model": "Seedance 2.0 Mini",
+      "billing": "3 credits/sec (480p-720p)",
+      "clip_5s_credits": 15,
+      "clip_10s_credits": 30,
+      "native_audio": true
+    },
+    {
+      "model": "Seedance 1.5 Pro",
+      "billing": "4 credits/sec (480p-1080p)",
+      "clip_5s_credits": 20,
+      "clip_10s_credits": 40,
+      "native_audio": true
+    },
+    {
+      "model": "Wan 3.0",
+      "billing": "3 / 6 / 12 credits/sec (480p / 720p / 1080p)",
+      "clip_5s_credits": [
+        15,
+        30,
+        60
+      ],
+      "clip_10s_credits": [
+        30,
+        60,
+        120
+      ],
+      "native_audio": true
+    },
+    {
+      "model": "Wan 2.7",
+      "billing": "7 / 10 credits/sec (720p / 1080p)",
+      "clip_5s_credits": [
+        35,
+        50
+      ],
+      "clip_10s_credits": [
+        70,
+        100
+      ],
+      "native_audio": false
+    },
+    {
+      "model": "Seedance 2.0 Fast",
+      "billing": "12 credits/sec (480p-720p)",
+      "clip_5s_credits": 60,
+      "clip_10s_credits": 120,
+      "native_audio": true
+    },
+    {
+      "model": "Seedance 2.0",
+      "billing": "14 credits/sec (480p-4K)",
+      "clip_5s_credits": 70,
+      "clip_10s_credits": 140,
+      "native_audio": true
+    },
+    {
+      "model": "Google Veo 3.1 / Lite",
+      "billing": "40 credits flat (fixed 8s)",
+      "clip_8s_credits": 40,
+      "native_audio": true
+    },
+    {
+      "model": "Google Veo 3.1 Pro",
+      "billing": "70 credits flat (fixed 8s)",
+      "clip_8s_credits": 70,
+      "native_audio": true
+    },
+    {
+      "model": "Kling v3.0",
+      "billing": "10 base + 16 credits/sec",
+      "clip_5s_credits": 90,
+      "clip_10s_credits": 170,
+      "native_audio": true
+    },
+    {
+      "model": "Kling v3.0 Pro",
+      "billing": "10 base + 22 credits/sec",
+      "clip_5s_credits": 120,
+      "clip_10s_credits": 230,
+      "native_audio": true
+    }
+  ],
+  "references": [
+    "https://seedance30.com/",
+    "https://seedance30.com/blog/seedance-3-0-vs-kling-4-vs-wan-5-2026",
+    "https://seedance30.com/pricing"
+  ]
+}
